@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TASK_01</title>
+    <style>
+        .box-container {
+            border: 1px solid black;
+            background-color: aqua;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 96vw;
+            height: 96vh;
+            margin: 0 auto;
+        }
+
+        .box-container .div_1 {
+            width: 30%;
+            height: 100%;
+            background-color: brown;
+        }
+
+        .box-container .div_2 {
+            width: 70%;
+            height: 100%;
+            background-color: blueviolet;
+        }
+
+        @media screen and (max-width: 576px) {
+            .box-container {
+                flex-direction: column;
+            }
+
+            .box-container .div_1 {
+                width: 100%;
+                height: 30%;
+            }
+
+            .box-container .div_2 {
+                width: 100%;
+                height: 70%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <div class="box-container">
+            <div class="div_1"></div>
+            <div class="div_2"></div>
+        </div>
+    </main>
+</body>
+
+</html>
